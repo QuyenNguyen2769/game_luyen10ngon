@@ -1,0 +1,70 @@
+dinh nghia ham JavaScript
+cac ham JavaScript duoc dinh nghia bang tu khoa function.
+ban co the su dung khai bao ham hoac bieu thuc ham.
+khai bao ham
+o phan truoc cua huong dan nay, ban da biet rang cac ham duoc khai bao bang cu phap sau:
+function functionName(parameters) {
+// ma se duoc thuc thi
+}
+cac ham da khai bao khong duoc thuc thi ngay lap tuc. chung duoc "luu de su dung sau" va se duoc thuc thi sau, khi chung duoc goi (goi).
+vi du
+function myFunction(a, b) {
+return a * b;
+}
+dau cham phay duoc su dung de phan tach cac cau lenh JavaScript co the thuc thi.
+vi khai bao ham khong phai la cau lenh co the thuc thi nen khong thuong ket thuc bang dau cham phay.
+bieu thuc ham
+mot ham JavaScript cung co the duoc dinh nghia bang bieu thuc.
+mot bieu thuc ham co the duoc luu tru trong mot bien:
+vi du
+const x = function (a, b) {return a * b};
+sau khi bieu thuc ham duoc luu tru trong mot bien, bien do co the duoc su dung nhu mot ham:
+vi du
+const x = function (a, b) {return a * b};
+let z = x(4, 3);
+ham tren thuc te la mot ham an danh (mot ham khong co ten).
+cac ham duoc luu tru trong cac bien khong can ten ham. chung luon duoc goi (goi) bang cach su dung ten bien.
+ham tren ket thuc bang dau cham phay vi no la mot phan cua cau lenh thuc thi.
+ham Function()
+nhu ban da thay trong cac vi du truoc, cac ham JavaScript duoc dinh nghia bang tu khoa function.
+cac ham cung co the duoc dinh nghia bang mot ham dung ham JavaScript tich hop co ten la Function().
+vi du
+const myFunction = new Function("a", "b", "return a * b");
+
+let x = myFunction(4, 3);
+thuc te, ban khong can phai su dung ham dung ham. vi du tren cung giong nhu cach viet:
+JavaScript Function Definitions
+JavaScript functions are defined with the function keyword.
+You can use a function declaration or a function expression.
+Function Declarations
+Earlier in this tutorial, you learned that functions are declared with the following syntax:
+function functionName(parameters) {
+  // code to be executed
+}
+Declared functions are not executed immediately. They are "saved for later use", and will be executed later, when they are invoked (called upon).
+Example
+function myFunction(a, b) {
+  return a * b;
+}
+Semicolons are used to separate executable JavaScript statements.
+Since a function declaration is not an executable statement, it is not common to end it with a semicolon.
+Function Expressions
+A JavaScript function can also be defined using an expression.
+A function expression can be stored in a variable:
+Example
+const x = function (a, b) {return a * b};
+After a function expression has been stored in a variable, the variable can be used as a function:
+Example
+const x = function (a, b) {return a * b};
+let z = x(4, 3);
+The function above is actually an anonymous function (a function without a name).
+Functions stored in variables do not need function names. They are always invoked (called) using the variable name.
+The function above ends with a semicolon because it is a part of an executable statement.
+The Function() Constructor
+As you have seen in the previous examples, JavaScript functions are defined with the function keyword.
+Functions can also be defined with a built-in JavaScript function constructor called Function().
+Example
+const myFunction = new Function("a", "b", "return a * b");
+
+let x = myFunction(4, 3);
+You actually don't have to use the function constructor. The example above is the same as writing:
